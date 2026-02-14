@@ -91,7 +91,7 @@ local function createESP(player)
 	end
 	
 	player.CharacterAdded:Connect(function(char)
-		task.wait(0.3)
+		task.wait(1)
 		setupCharacter(char)
 	end)
 end
